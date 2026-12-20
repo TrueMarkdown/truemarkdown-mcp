@@ -1,6 +1,6 @@
 # TrueMarkdown MCP
 
-mcp-name: io.github.truemarkdown/truemarkdown
+mcp-name: io.github.TrueMarkdown/truemarkdown
 
 TrueMarkdown MCP is a local stdio adapter for Claude Code, Codex, and other
 MCP clients. It exposes `convert_document` for PDF, DOCX, HTML/HTM, and TXT.
@@ -22,7 +22,8 @@ Set an explicit document root to limit file access. If unset, the adapter uses
 the MCP process's working directory. `TRUEMARKDOWN_API_URL` can optionally
 select a different trusted HTTPS origin.
 
-Once the package is published, install it with [uv](https://docs.astral.sh/uv/):
+Run the [PyPI package](https://pypi.org/project/truemarkdown-mcp/) with
+[uv](https://docs.astral.sh/uv/):
 
 ```bash
 claude mcp add truemarkdown -- uvx truemarkdown-mcp

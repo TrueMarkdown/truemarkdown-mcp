@@ -139,7 +139,7 @@ def dispatch(message: dict) -> dict | None:
         result = {
             "protocolVersion": "2024-11-05",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "truemarkdown", "version": "0.1.0"},
+            "serverInfo": {"name": "truemarkdown", "version": "0.1.1"},
         }
     elif method == "ping":
         result = {}
