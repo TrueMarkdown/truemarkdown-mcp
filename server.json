@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.truemarkdown/truemarkdown",
+  "title": "TrueMarkdown",
+  "description": "Convert authorized local documents to Markdown through the TrueMarkdown HTTPS API.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/TrueMarkdown/truemarkdown-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "truemarkdown-mcp",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {
+          "name": "TRUEMARKDOWN_API_KEY",
+          "description": "TrueMarkdown API key.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "TRUEMARKDOWN_DOCUMENT_ROOT",
+          "description": "Absolute path to the folder the adapter may read. Defaults to the process working directory.",
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

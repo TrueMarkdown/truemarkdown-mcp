@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truemarkdown-mcp"
+version = "0.1.0"
+description = "Local stdio MCP adapter for the TrueMarkdown document conversion API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.scripts]
+truemarkdown-mcp = "truemarkdown_mcp:main"
+
+[project.urls]
+Documentation = "https://truemarkdown.com/docs"
+Repository = "https://github.com/TrueMarkdown/truemarkdown-mcp"
+
+[tool.setuptools]
+py-modules = ["truemarkdown_mcp"]
